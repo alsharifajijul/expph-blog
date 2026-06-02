@@ -1,2 +1,2 @@
 # expph-blog
-A content platform focused on OFW guides, finance, business, travel, food, technology, and educational content.
+A content platform featuring OFW guides, finance, business, travel, food, technology, educational resources, and cultural content that promotes Tausug heritage, traditions, history, and identity.
